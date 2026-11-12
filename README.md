@@ -2,7 +2,9 @@
 
 # Muhammad Dawood
 
-Final-year BSc Computer Science student at the University of London (graduating 2027), based in Greater Manchester and looking for graduate and junior software developer roles.
+Final-year BSc Computer Science student at the University of London (graduating 2028), based in Greater Manchester and looking for 2027 software engineering internships.
+
+**Portfolio, with the VR gameplay video and playable demos: [dawood2k1.github.io](https://dawood2k1.github.io/)**
 
 The problems I enjoy most are the ones where you can see or hear when the code is wrong: a collision that looks off, audio that clicks, a gesture that fires twice.
 
@@ -19,11 +21,11 @@ The problems I enjoy most are the ones where you can see or hear when the code i
 
 ## Now building: a hand-tracked VR game
 
-<a href="https://www.linkedin.com/feed/update/urn:li:activity:7523352457809235969/"><img src="assets/vr-game.gif" alt="Both hands throwing fireballs at a drone in the VR game" width="600"></a>
+<a href="https://dawood2k1.github.io/#vr"><img src="assets/vr-game.gif" alt="Both hands throwing fireballs at a drone in the VR game" width="600"></a>
 
 A Meta Quest game played with bare hands, no controllers: pinch to charge and throw fire, thrust an open palm to Force Push, hold a palm up to phase-step. Most of the work is in the gesture recognition, reading palm direction and hand speed so a power fires when you mean it and stays quiet when you don't. Unity, C#, OpenXR and XR Hands.
 
-The code is private while the game is in development. **[Watch the Chapter One reel on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7523352457809235969/)**
+The code is private while the game is in development. **[Watch the Chapter One gameplay video](https://dawood2k1.github.io/#vr)** (also on [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7523352457809235969/)).
 
 ## Projects
 
@@ -72,4 +74,5 @@ The code is private while the game is in development. **[Watch the Chapter One r
 
 ## Contact
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-dawood2k1.github.io-FF7A33?style=flat-square&logo=githubpages&logoColor=white)](https://dawood2k1.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-muhammaddawood--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammaddawood-dev)
