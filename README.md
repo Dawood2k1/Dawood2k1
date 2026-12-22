@@ -27,6 +27,16 @@ A Meta Quest game played with bare hands, no controllers: pinch to charge and th
 
 The code is private while the game is in development. **[Watch the Chapter One gameplay video](https://dawood2k1.github.io/#vr)** (also on [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7523352457809235969/)).
 
+## Casebound: highest mark in the session
+
+<a href="https://dawood2k1.github.io/casebound/"><img src="assets/casebound.jpg" alt="Casebound on a phone: the home screen, the theatre scene and an evidence close-up" width="600"></a>
+
+A one-handed courtroom mystery for phones: search the scene, test the evidence, then take the witness's story apart. Two complete cases, offline play, cloud saves secured with PostgreSQL row-level security, and 85 rendered Jest tests. React Native, Expo and Supabase.
+
+It was my final project for Mobile Development at the University of London, where I scored the highest mark of all candidates in the April–September 2026 session (87%).
+
+**[Play it in your browser](https://dawood2k1.github.io/casebound/)** · **[Code](https://github.com/Dawood2k1/casebound)**
+
 ## Projects
 
 <table>
@@ -63,7 +73,6 @@ The code is private while the game is in development. **[Watch the Chapter One g
 ### More
 
 - **[Weather Wiz](https://github.com/Dawood2k1/weather-wiz-cpp)** (C++): command-line candlestick charts of 40 years of European temperatures, with filtering and moving-average forecasts.
-- **Casebound** (React Native, Expo, Supabase, Jest): a one-handed courtroom mystery for mobile. Code private for now.
 - **Traffic motion detection** (Python, OpenCV): detects, tracks and counts moving cars in traffic-camera footage. Code private for now.
 - **Audio steganography** (Python, NumPy): recovers a message hidden in ultrasound and hides text in WAV audio. Code private for now.
 
