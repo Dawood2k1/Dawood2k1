@@ -68,13 +68,26 @@ It was my final project for Mobile Development at the University of London, wher
       <br><sub>Python · pandas · scikit-learn</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/audio-codec.jpg" alt="Bar chart of file size: original WAV 1,002 KB, fixed Rice coding 857 KB, per-block Rice coding 425 KB">
+      <br><b>Lossless audio codec</b> · code on request
+      <br>Rice coding for WAV audio with a setting chosen per block: 57.6% smaller on one recording, 4.2% on a noisier one, byte-identical after decoding.
+      <br><sub>Python · NumPy</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/car-counter.jpg" alt="Diagram of tracked cars crossing a counting line on the road to downtown">
+      <br><b>Traffic car counter</b> · code on request
+      <br>Detects, tracks and counts moving cars: 13 of 13 downtown-bound cars in two recordings, with no false counts in a manual review.
+      <br><sub>Python · OpenCV · SciPy</sub>
+    </td>
+  </tr>
 </table>
 
 ### More
 
 - **[Weather Wiz](https://github.com/Dawood2k1/weather-wiz-cpp)** (C++): command-line candlestick charts of 40 years of European temperatures, with filtering and moving-average forecasts.
-- **Traffic motion detection** (Python, OpenCV): detects, tracks and counts moving cars in traffic-camera footage. Code private for now.
-- **Audio steganography** (Python, NumPy): recovers a message hidden in ultrasound and hides text in WAV audio. Code private for now.
+- **Audio steganography** (Python, NumPy): recovers a message hidden in ultrasound and hides text in WAV audio. Code on request.
 
 ## Certificates
 
